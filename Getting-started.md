@@ -1,4 +1,4 @@
-TreeDS library is a header only library. To start using it tou just have to:
+TreeDS library is a header only library. To start using it you just have to:
     #include <TreeDS/tree.h>
 in your C++11 file.
 
